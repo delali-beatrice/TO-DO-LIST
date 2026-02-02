@@ -49,8 +49,15 @@ event handling, conditional logic, and data persistence.
 
 ## Screenshot
 
-<img width="1352" height="643" alt="screenshoot" src="https://github.com/user-attachments/assets/2dbea9f3-641c-4831-a05d-7e00a5805635" />
+![Screenshot](screenshot.PNG)
 
+---
+
+## 🌐 Live Demo
+   ``` bash
+https://delali-beatrice.github.io/Survey-Form/
+
+---
 
 ## 📌 Author
 
