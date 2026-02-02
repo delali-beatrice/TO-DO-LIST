@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="intro">
+        <h1>Welcome to Your To-Do List ✨</h1>
+         <p>Stay organized, stay focused 🚀.
+             Add your tasks, check them off, and enjoy the satisfaction of progress.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <h2>My To-Do List</h2>
+        <form id="taskForm">
+            <input 
+             type="text" 
+             id="taskInput"
+             placeholder="Enter a task"  
+        >
+        
+        <!-- deadline input -->
+       <input type="date" id="deadlineInput">
+
+        </form>
+             
+        <button onclick="addTask()" id="addTask" type="button">Add Task</button>
+
+        <div id="filterButtons">
+             <!-- filter buttons -->
+             <button onclick="filterTasks('all')" class="filter-btn">All</button>
+             <button onclick="filterTasks('today')" class="filter-btn">Today</button>
+             <button onclick="filterTasks('overdue')" class="filter-btn">Overdue</button>
+             <button onclick="filterTasks('upcoming')" class="filter-btn">Upcoming</button>
+        </div>
+        
+        <ul id="taskList"></ul>
+    </div>
+
+    <div id="quoteBox" class="quote-box">
+         <p id="quoteText">“Small steps every day.”</p>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
