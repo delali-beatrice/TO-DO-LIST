@@ -55,10 +55,4 @@ event handling, conditional logic, and data persistence.
 
 ## 🌐 Live Demo
    ``` bash
-https://delali-beatrice.github.io/Survey-Form/
-
----
-
-## 📌 Author
-
-**Kpemini Delali Beatrice**
+   https://delali-beatrice.github.io/TO-DO-LIST/
